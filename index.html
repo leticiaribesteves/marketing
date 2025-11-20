@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html>
     <head>
  <style>
  body {
@@ -43,7 +44,7 @@
  const targetLatitude = 42.03188; // Latitude da Loja
  const targetLongitude = -8.63318; // Longitude da Loja
  // URL do Webhook do Make
- const makeWebhookURL = "https://hook.eu1.make.com/b9muj8nhtu1lvin9sr0kchvdrxxnlmfp"; // Substituir pelo nosso Webhook do Make
+ const makeWebhookURL = "https://hook.eu1.make.com/vlq44he4rxhhfczf19f2el8j4dh5uqpg"; // Substituir pelo nosso Webhook do Make
 // Função para capturar a localização do utilizador
  function getLocation() {
  const email = document.getElementById("email").value;
@@ -67,7 +68,7 @@ function calculateDistanceAndSend(position, email) {
  // Calcular a distância entre o utilizador e a loja
  const distance = calculateDistance(userLatitude, userLongitude, targetLatitude, targetLongitude);
  // Atualizar o status para informar que os dados foram enviados
- document.getElementById("status").innerHTML = `Distância calculada: ${distance.toFixed(2)} km.Enviando dados...`;
+ document.getElementById("status").innerHTML = `Distância calculada: ${distance.toFixed(2)} km. Enviando dados...`;
  // Dados a serem enviados para o Make
  const data = {
  email: email,
@@ -121,4 +122,5 @@ function showError(error) {
  }
  </script>
     </body>
+
 </html>
